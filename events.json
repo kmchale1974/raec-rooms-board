@@ -2,32 +2,130 @@
   "season": "courts",
   "slots": [
     {
+      "roomId": "Quarter Turf NA",
+      "startMin": 420,
+      "endMin": 1380,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "HOLD - Chicagoland Indoor Soccer"
+    },
+    {
+      "roomId": "Quarter Turf NB",
+      "startMin": 420,
+      "endMin": 1380,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "HOLD - Chicagoland Indoor Soccer"
+    },
+    {
+      "roomId": "Quarter Turf SA",
+      "startMin": 420,
+      "endMin": 1380,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "HOLD - Chicagoland Indoor Soccer"
+    },
+    {
+      "roomId": "Quarter Turf SB",
+      "startMin": 420,
+      "endMin": 1380,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "HOLD - Chicagoland Indoor Soccer"
+    },
+    {
       "roomId": "1A",
       "startMin": 540,
       "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "CLOSED FOR BLACK FRIDAY"
+      "title": "3 Step Sports, Lucas Megleo",
+      "subtitle": "3 STEP SPORTS"
     },
     {
       "roomId": "1B",
       "startMin": 540,
       "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "CLOSED FOR BLACK FRIDAY"
+      "title": "3 Step Sports, Lucas Megleo",
+      "subtitle": "3 STEP SPORTS"
     },
     {
       "roomId": "2A",
       "startMin": 540,
       "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "CLOSED FOR BLACK FRIDAY"
+      "title": "3 Step Sports, Lucas Megleo",
+      "subtitle": "3 STEP SPORTS"
     },
     {
       "roomId": "2B",
       "startMin": 540,
       "endMin": 1320,
+      "title": "3 Step Sports, Lucas Megleo",
+      "subtitle": "3 STEP SPORTS"
+    },
+    {
+      "roomId": "9A",
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "3 Step Sports, Lucas Megleo",
+      "subtitle": "3 STEP SPORTS"
+    },
+    {
+      "roomId": "9B",
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "3 Step Sports, Lucas Megleo",
+      "subtitle": "3 STEP SPORTS"
+    },
+    {
+      "roomId": "10A",
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "3 Step Sports, Lucas Megleo",
+      "subtitle": "3 STEP SPORTS"
+    },
+    {
+      "roomId": "10B",
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "3 Step Sports, Lucas Megleo",
+      "subtitle": "3 STEP SPORTS"
+    },
+    {
+      "roomId": "3",
+      "startMin": 540,
+      "endMin": 1320,
       "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "CLOSED FOR BLACK FRIDAY"
+      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
+    },
+    {
+      "roomId": "4",
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
+    },
+    {
+      "roomId": "5",
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
+    },
+    {
+      "roomId": "6",
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
+    },
+    {
+      "roomId": "7",
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
+    },
+    {
+      "roomId": "8",
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
     }
   ]
 }
