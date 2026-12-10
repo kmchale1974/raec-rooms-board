@@ -72,32 +72,39 @@
       "subtitle": ""
     },
     {
-      "roomId": "9A",
-      "startMin": 1050,
-      "endMin": 1230,
-      "title": "Empower Volleyball (Rec), Dean Baxendale",
-      "subtitle": "Volleyball 2026 Q4 Pattern"
+      "roomId": "Quarter Turf NA",
+      "startMin": 1020,
+      "endMin": 1320,
+      "title": "Plainfield Soccer Club",
+      "subtitle": "Soccer 2026 Q4 Pattern"
+    },
+    {
+      "roomId": "Quarter Turf NB",
+      "startMin": 1020,
+      "endMin": 1320,
+      "title": "Plainfield Soccer Club",
+      "subtitle": "Soccer 2026 Q4 Pattern"
+    },
+    {
+      "roomId": "Quarter Turf SA",
+      "startMin": 1020,
+      "endMin": 1320,
+      "title": "Plainfield Soccer Club",
+      "subtitle": "Soccer 2026 Q4 Pattern"
+    },
+    {
+      "roomId": "Quarter Turf SB",
+      "startMin": 1020,
+      "endMin": 1320,
+      "title": "Plainfield Soccer Club",
+      "subtitle": "Soccer 2026 Q4 Pattern"
     },
     {
       "roomId": "9B",
-      "startMin": 1050,
-      "endMin": 1230,
-      "title": "Empower Volleyball (Rec), Dean Baxendale",
-      "subtitle": "Volleyball 2026 Q4 Pattern"
-    },
-    {
-      "roomId": "10A",
-      "startMin": 1050,
-      "endMin": 1230,
-      "title": "Empower Volleyball (Rec), Dean Baxendale",
-      "subtitle": "Volleyball 2026 Q4 Pattern"
-    },
-    {
-      "roomId": "10B",
-      "startMin": 1050,
-      "endMin": 1230,
-      "title": "Empower Volleyball (Rec), Dean Baxendale",
-      "subtitle": "Volleyball 2026 Q4 Pattern"
+      "startMin": 1020,
+      "endMin": 1080,
+      "title": "Sam Franklin Training, Sam Franklin",
+      "subtitle": "Basketball 2026 Q4 Pattern"
     },
     {
       "roomId": "1A",
@@ -126,6 +133,27 @@
       "endMin": 1260,
       "title": "Belusa United Volleyball, Nicole Diamond",
       "subtitle": "Volleyball 2026 Q4 Pattern"
+    },
+    {
+      "roomId": "9A",
+      "startMin": 1080,
+      "endMin": 1260,
+      "title": "D1 Training (Stay 22uned, Inc.), D1 Training (Stay 22uned, Inc.)",
+      "subtitle": "Basketball 2026 Q4 Pattern"
+    },
+    {
+      "roomId": "9B",
+      "startMin": 1080,
+      "endMin": 1260,
+      "title": "D1 Training (Stay 22uned, Inc.), D1 Training (Stay 22uned, Inc.)",
+      "subtitle": "Basketball 2026 Q4 Pattern"
+    },
+    {
+      "roomId": "10B",
+      "startMin": 1110,
+      "endMin": 1230,
+      "title": "Illinois Lady Elite, Darius McCullough",
+      "subtitle": "Basketball Q4 Pattern"
     }
   ]
 }
