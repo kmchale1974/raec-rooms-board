@@ -2,109 +2,32 @@
   "season": "courts",
   "slots": [
     {
-      "roomId": "3",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
-    },
-    {
-      "roomId": "4",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
-    },
-    {
-      "roomId": "5",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
-    },
-    {
-      "roomId": "6",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
-    },
-    {
-      "roomId": "7",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
-    },
-    {
-      "roomId": "8",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
-    },
-    {
-      "roomId": "9A",
-      "startMin": 570,
-      "endMin": 750,
-      "title": "Open Pickleball",
-      "subtitle": ""
-    },
-    {
-      "roomId": "9B",
-      "startMin": 570,
-      "endMin": 750,
-      "title": "Open Pickleball",
-      "subtitle": ""
-    },
-    {
-      "roomId": "10A",
-      "startMin": 570,
-      "endMin": 750,
-      "title": "Open Pickleball",
-      "subtitle": ""
-    },
-    {
-      "roomId": "10B",
-      "startMin": 570,
-      "endMin": 750,
-      "title": "Open Pickleball",
-      "subtitle": ""
-    },
-    {
-      "roomId": "9B",
-      "startMin": 1020,
-      "endMin": 1080,
-      "title": "Sam Franklin Training, Sam Franklin",
-      "subtitle": "Basketball 2026 Q4 Pattern"
-    },
-    {
       "roomId": "1A",
-      "startMin": 1080,
-      "endMin": 1260,
-      "title": "Belusa United Volleyball, Nicole Diamond",
-      "subtitle": "Volleyball 2026 Q4 Pattern"
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "CLOSED FOR CHRISTMAS EVE"
     },
     {
       "roomId": "1B",
-      "startMin": 1080,
-      "endMin": 1260,
-      "title": "Belusa United Volleyball, Nicole Diamond",
-      "subtitle": "Volleyball 2026 Q4 Pattern"
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "CLOSED FOR CHRISTMAS EVE"
     },
     {
       "roomId": "2A",
-      "startMin": 1080,
-      "endMin": 1260,
-      "title": "Belusa United Volleyball, Nicole Diamond",
-      "subtitle": "Volleyball 2026 Q4 Pattern"
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "CLOSED FOR CHRISTMAS EVE"
     },
     {
       "roomId": "2B",
-      "startMin": 1080,
-      "endMin": 1260,
-      "title": "Belusa United Volleyball, Nicole Diamond",
-      "subtitle": "Volleyball 2026 Q4 Pattern"
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "CLOSED FOR CHRISTMAS EVE"
     }
   ]
 }
