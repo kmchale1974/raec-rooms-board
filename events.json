@@ -2,102 +2,32 @@
   "season": "courts",
   "slots": [
     {
-      "roomId": "3",
+      "roomId": "1A",
       "startMin": 540,
       "endMin": 1320,
       "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
-    },
-    {
-      "roomId": "4",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
-    },
-    {
-      "roomId": "5",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
-    },
-    {
-      "roomId": "6",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
-    },
-    {
-      "roomId": "7",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
-    },
-    {
-      "roomId": "8",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "NO FIELDHOUSE - TURF INSTALLED"
-    },
-    {
-      "roomId": "Quarter Turf NA",
-      "startMin": 540,
-      "endMin": 720,
-      "title": "Chicagoland Indoor Soccer",
-      "subtitle": "Chicago Fire Camps & Clinics"
-    },
-    {
-      "roomId": "Quarter Turf NB",
-      "startMin": 540,
-      "endMin": 720,
-      "title": "Chicagoland Indoor Soccer",
-      "subtitle": "Chicago Fire Camps & Clinics"
-    },
-    {
-      "roomId": "9A",
-      "startMin": 570,
-      "endMin": 750,
-      "title": "Open Pickleball",
-      "subtitle": ""
-    },
-    {
-      "roomId": "9B",
-      "startMin": 570,
-      "endMin": 750,
-      "title": "Open Pickleball",
-      "subtitle": ""
-    },
-    {
-      "roomId": "10A",
-      "startMin": 570,
-      "endMin": 750,
-      "title": "Open Pickleball",
-      "subtitle": ""
-    },
-    {
-      "roomId": "10B",
-      "startMin": 570,
-      "endMin": 750,
-      "title": "Open Pickleball",
-      "subtitle": ""
-    },
-    {
-      "roomId": "9B",
-      "startMin": 1020,
-      "endMin": 1080,
-      "title": "Sam Franklin Training, Sam Franklin",
-      "subtitle": "Basketball 2026 Q4 Pattern"
+      "subtitle": "CLOSED FOR NEW YEARS EVE"
     },
     {
       "roomId": "1B",
-      "startMin": 1110,
-      "endMin": 1230,
-      "title": "Illinois Lady Elite, Darius McCullough",
-      "subtitle": "Basketball Q4 Pattern"
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "CLOSED FOR NEW YEARS EVE"
+    },
+    {
+      "roomId": "2A",
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "CLOSED FOR NEW YEARS EVE"
+    },
+    {
+      "roomId": "2B",
+      "startMin": 540,
+      "endMin": 1320,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "CLOSED FOR NEW YEARS EVE"
     }
   ]
 }
