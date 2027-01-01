@@ -1,33 +1,4 @@
 {
   "season": "courts",
-  "slots": [
-    {
-      "roomId": "1A",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "CLOSED FOR NEW YEARS EVE"
-    },
-    {
-      "roomId": "1B",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "CLOSED FOR NEW YEARS EVE"
-    },
-    {
-      "roomId": "2A",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "CLOSED FOR NEW YEARS EVE"
-    },
-    {
-      "roomId": "2B",
-      "startMin": 540,
-      "endMin": 1320,
-      "title": "RAEC Front Desk, Rentals - On Hold",
-      "subtitle": "CLOSED FOR NEW YEARS EVE"
-    }
-  ]
+  "slots": []
 }
