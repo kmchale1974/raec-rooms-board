@@ -1,4 +1,33 @@
 {
   "season": "courts",
-  "slots": []
+  "slots": [
+    {
+      "roomId": "Quarter Turf NA",
+      "startMin": 420,
+      "endMin": 1380,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "HOLD - Chicagoland Indoor Soccer"
+    },
+    {
+      "roomId": "Quarter Turf NB",
+      "startMin": 420,
+      "endMin": 1380,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "HOLD - Chicagoland Indoor Soccer"
+    },
+    {
+      "roomId": "Quarter Turf SA",
+      "startMin": 420,
+      "endMin": 1380,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "HOLD - Chicagoland Indoor Soccer"
+    },
+    {
+      "roomId": "Quarter Turf SB",
+      "startMin": 420,
+      "endMin": 1380,
+      "title": "RAEC Front Desk, Rentals - On Hold",
+      "subtitle": "HOLD - Chicagoland Indoor Soccer"
+    }
+  ]
 }
